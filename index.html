@@ -3,218 +3,290 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maison Noir — Spring/Summer XXVI</title>
+<title>Bold Miracles — Miracle City</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="site-header">
-  <a class="wordmark" href="#">Maison Noir</a>
+  <a class="brand" href="#">
+    <svg class="brand-mark" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+      <circle cx="17" cy="17" r="15.5" stroke="currentColor" stroke-width="1"/>
+      <path d="M17 5.5L19.6 14.4L28.5 17L19.6 19.6L17 28.5L14.4 19.6L5.5 17L14.4 14.4L17 5.5Z" stroke="currentColor" stroke-width="1"/>
+    </svg>
+    <span class="brand-word">Bold Miracles</span>
+  </a>
+
   <nav class="site-nav">
-    <a href="#ateliers">Ateliers</a>
-    <a href="#edit">The&nbsp;Edit</a>
-    <a href="#press">Press</a>
-    <a href="#access">Access</a>
-  </nav>
-</header>
-
-<!-- ============ HERO — full-bleed cinematic hero, bottom-anchored copy + hairline meta rows.
-     Pattern from BYQ "babka-hero-3" (Full-Bleed Hero with Meta Rows). Typography, radius,
-     spacing and motion tokens from BYQ style system "The Lavender Shore" — dark variant. ============ -->
-<section class="hero">
-  <img class="hero-image" src="assets/img/hero.jpg" alt="Editorial monochrome portrait, Maison Noir Spring/Summer XXVI">
-  <div class="hero-scrim"></div>
-
-  <div class="hero-content">
-    <p class="eyebrow">Spring — Summer&nbsp;XXVI</p>
-    <h1 class="hero-headline" id="headline">Discipline,<br>worn <em>loud</em>.</h1>
-
-    <div class="meta-rows">
-      <div class="meta-row">
-        <span>Collection</span>
-        <span>Eleven silhouettes, one sitting</span>
-      </div>
-      <div class="meta-row">
-        <span>Atelier</span>
-        <span>Paris — hand-finished</span>
-      </div>
-      <div class="meta-row">
-        <span>Access</span>
-        <span>By invitation only</span>
+    <div class="nav-drop">
+      <button type="button" class="nav-drop-btn">Miracle City <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="nav-drop-panel">
+        <a href="#districts">The Districts</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#founder">Founder</a>
       </div>
     </div>
+    <a href="#districts">Districts</a>
+    <a href="#experiences">Experiences</a>
+    <a href="#press">Journal</a>
+    <a href="#founder">About</a>
+  </nav>
 
-    <a class="text-cta" href="#edit">
-      <span>Enter the collection</span>
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
+  <a class="btn btn--primary btn--sm" href="#access">
+    <span>Enter the City</span>
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4.5M11 3V9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <img class="hero-image" src="assets/img/hero.jpg" alt="Miracle City skyline at night">
+  <div class="hero-scrim"></div>
+  <span class="hero-pin">Miracle City Manila</span>
+
+  <div class="hero-content">
+    <p class="eyebrow">Welcome to Miracle City</p>
+    <h1 class="hero-headline">IMPOSSIBLE<br><em>to</em> COMPETE</h1>
+    <p class="hero-copy">A living ecosystem where identity becomes influence, influence becomes impact, and impact becomes legacy.</p>
+    <p class="hero-tagline">This is Bold Miracles.<br><span class="script">This is Miracle City.</span></p>
+
+    <div class="hero-actions">
+      <a class="btn btn--primary" href="#access">
+        <span>Enter the City</span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4.5M11 3V9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="btn btn--ghost" href="#founder">
+        <span class="play-dot"><svg width="9" height="10" viewBox="0 0 9 10" fill="currentColor"><path d="M0 0L9 5L0 10V0Z"/></svg></span>
+        <span>Watch the Film</span>
+      </a>
+    </div>
   </div>
 </section>
 
-<!-- ============ PRESS STRIP — typographic "as featured in" row, no logo images/badges. ============ -->
-<section class="press">
-  <p class="press-label">As featured in</p>
+<!-- ============ PRESS ROW ============ -->
+<section class="press" id="press">
+  <span class="press-label">As seen in</span>
   <div class="press-row">
-    <span>Vogue</span>
-    <span>Business of Fashion</span>
-    <span>WWD</span>
-    <span>Dazed</span>
-    <span>AnOther</span>
+    <span class="press-name">Forbes</span>
+    <span class="press-name press-name--script">Tatler</span>
+    <span class="press-name">Robb Report</span>
+    <span class="press-name">Entrepreneur</span>
+    <span class="press-name">Prestige</span>
+    <span class="press-name press-name--italic">Esquire</span>
   </div>
 </section>
 
-<!-- ============ MANIFESTO — centered oversized italic serif statement on Midnight Tide canvas.
-     Pattern: BYQ style guide's own "Editorial dark break" example prompt. ============ -->
-<section class="manifesto" id="manifesto">
-  <p class="eyebrow eyebrow--center">(Manifesto)</p>
-  <p class="manifesto-line">We don't follow the season.<br>We <em>close</em> it.</p>
-</section>
-
-<!-- ============ ATELIERS — sticky label + vertical hairline-divided list, no icon cards.
-     Pattern from BYQ "offthegrid-value-features-5" (Services Grid with Sticky Header),
-     stripped of its card chrome per the "less UI" direction. ============ -->
-<section class="ateliers" id="ateliers">
-  <div class="ateliers-inner">
-    <div class="ateliers-head">
-      <p class="eyebrow">(The&nbsp;Ateliers)</p>
-      <h2>One house.<br>Six disciplines.</h2>
-      <p class="ateliers-copy">Every discipline is housed under one roof in the 11th arrondissement, run by a single pattern-cutter's standard: nothing leaves the atelier twice.</p>
-      <a class="text-cta" href="#press">
-        <span>Read the press</span>
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<!-- ============ DISTRICTS ============ -->
+<section class="districts" id="districts">
+  <div class="split">
+    <div class="split-head">
+      <p class="eyebrow">The City. Six Districts.</p>
+      <h2>One Ecosystem.<br><em>Infinite Advantage.</em></h2>
+      <p class="split-copy">Miracle City is designed for those who refuse to blend in. Six integrated districts. One unified standard: Bold Miracles.</p>
+      <a class="btn btn--outline" href="#experiences">
+        <span>Explore the Districts</span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4.5M11 3V9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>
 
-    <ol class="ateliers-list">
-      <li><span class="ateliers-num">01</span><span class="ateliers-title">Tailoring</span><span class="ateliers-desc">Structured outerwear, hand-canvassed.</span></li>
-      <li><span class="ateliers-num">02</span><span class="ateliers-title">Leather</span><span class="ateliers-desc">Vegetable-tanned, left to age by hand.</span></li>
-      <li><span class="ateliers-num">03</span><span class="ateliers-title">Footwear</span><span class="ateliers-desc">Goodyear-welted, built to be resoled for decades.</span></li>
-      <li><span class="ateliers-num">04</span><span class="ateliers-title">Accessories</span><span class="ateliers-desc">Small leather goods, numbered editions only.</span></li>
-      <li><span class="ateliers-num">05</span><span class="ateliers-title">Bridal</span><span class="ateliers-desc">Made to order, a single fitting.</span></li>
-      <li><span class="ateliers-num">06</span><span class="ateliers-title">Archive</span><span class="ateliers-desc">Past collections, reissued once a year.</span></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ THE EDIT — asymmetric statement + offset imagery.
-     Pattern from BYQ "nextwell-intro-text-2" (asymmetric image grid under a two-tone
-     statement headline) recomposed with imagery scattered per "superior-space-hero-6". ============ -->
-<section class="edit" id="edit">
-  <div class="edit-head">
-    <h2>Eleven pieces. <span>No repeats.</span></h2>
-    <a class="text-cta" href="#access">
-      <span>Request access</span>
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-  </div>
-
-  <div class="edit-grid">
-    <figure class="edit-photo edit-photo--tall">
-      <img src="assets/img/edit-tall.jpg" alt="Full length editorial fashion portrait" loading="lazy">
-      <figcaption>Look 03</figcaption>
-    </figure>
-    <figure class="edit-photo edit-photo--offset">
-      <img src="assets/img/edit-offset.jpg" alt="Fashion editorial close detail" loading="lazy">
-      <figcaption>Detail</figcaption>
-    </figure>
-    <figure class="edit-photo edit-photo--wide">
-      <img src="assets/img/edit-wide.jpg" alt="Detail shot, tailored coat" loading="lazy">
-      <figcaption>Look 07</figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- ============ TRUST STRIP — four-up hairline-divided row, replaces icon/badge feature strip. ============ -->
-<section class="trust-strip">
-  <div class="trust-item">By appointment only</div>
-  <div class="trust-item">Hand-finished in Paris</div>
-  <div class="trust-item">Numbered editions</div>
-  <div class="trust-item">Lifetime repair</div>
-</section>
-
-<!-- ============ PRESS / CLIENTS — centered pull-quote testimonials on Midnight Tide canvas.
-     Pattern from BYQ "babka-testimonials-3" (Centered Quote Testimonial Block), used three
-     times in a row instead of a carousel, keeping the "no UI chrome" rule from the brief. ============ -->
-<section class="testimonials" id="press">
-  <div class="testimonials-inner">
-    <p class="eyebrow eyebrow--center">(Press &amp; Clients)</p>
-
-    <div class="testimonial">
-      <p class="testimonial-quote">"Maison Noir doesn't dress you for the season. It dresses you for the decade."</p>
-      <p class="testimonial-attr">Business of Fashion</p>
-    </div>
-    <div class="testimonial">
-      <p class="testimonial-quote">"Eleven pieces a year, and I've never once wanted a twelfth."</p>
-      <p class="testimonial-attr">Private client, Paris</p>
-    </div>
-    <div class="testimonial">
-      <p class="testimonial-quote">"The most disciplined collection left in ready-to-wear."</p>
-      <p class="testimonial-attr">WWD</p>
+    <div class="card-grid">
+      <article class="district-card">
+        <div class="card-media"><img src="assets/img/district-01.jpg" alt="" loading="lazy"><span class="card-icon">◎</span></div>
+        <h3>Icon Energy<br>District</h3>
+        <p>Identity, embodiment, inner power. Embodicode Hotel.</p>
+      </article>
+      <article class="district-card">
+        <div class="card-media"><img src="assets/img/district-02.jpg" alt="" loading="lazy"><span class="card-icon">◈</span></div>
+        <h3>Visibility<br>District</h3>
+        <p>Authority, content, being seen, public presence.</p>
+      </article>
+      <article class="district-card">
+        <div class="card-media"><img src="assets/img/district-03.jpg" alt="" loading="lazy"><span class="card-icon">△</span></div>
+        <h3>Offer Architecture<br>District</h3>
+        <p>Positioning, packaging, category design.</p>
+      </article>
+      <article class="district-card">
+        <div class="card-media"><img src="assets/img/district-04.jpg" alt="" loading="lazy"><span class="card-icon">▤</span></div>
+        <h3>Revenue<br>District</h3>
+        <p>Sales, monetization, premium pricing, cash flow.</p>
+      </article>
+      <article class="district-card">
+        <div class="card-media"><img src="assets/img/district-05.jpg" alt="" loading="lazy"><span class="card-icon">✦</span></div>
+        <h3>Client Experience<br>District</h3>
+        <p>Delivery, retention, loyalty, transformation.</p>
+      </article>
+      <article class="district-card">
+        <div class="card-media"><img src="assets/img/district-06.jpg" alt="" loading="lazy"><span class="card-icon">⛨</span></div>
+        <h3>Wealth Systems<br>District</h3>
+        <p>Operations, infrastructure, leadership, scale.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ============ FOUNDER — portrait + bio, thin rule, pull quote.
-     Pattern from BYQ "babka-team-grid-2" (Team Section With Founder Bio), advisor grid
-     dropped to keep the section to one voice per the "less UI" direction. ============ -->
-<section class="founder">
-  <div class="founder-inner">
-    <figure class="founder-photo">
-      <img src="assets/img/founder.jpg" alt="Portrait of Amélie Voss, founder and creative director of Maison Noir" loading="lazy">
-    </figure>
-    <div class="founder-copy">
-      <p class="eyebrow">(Founder)</p>
-      <h3>Amélie&nbsp;Voss</h3>
-      <p class="founder-quote">"I don't design for a season. I design for the one piece someone reaches for a decade from now — everything else is noise."</p>
-      <p class="founder-sig">— A.&nbsp;Voss, Founder &amp; Creative Director</p>
+<div class="divider">
+  <span>◆</span>
+  <p>One city, six districts. Endless impact.</p>
+  <span>◆</span>
+</div>
+
+<!-- ============ EXPERIENCES ============ -->
+<section class="experiences" id="experiences">
+  <div class="split">
+    <div class="split-head">
+      <p class="eyebrow">Experiences &amp; Offer Architecture</p>
+      <h2>We Build What<br><em>Guarantees Results.</em></h2>
+      <p class="split-copy">From private sanctuaries to high-impact implementations, every experience in Miracle City is built to transform.</p>
+      <a class="btn btn--outline" href="#founder">
+        <span>Explore Experiences</span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4.5M11 3V9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <div class="exp-row">
+      <figure class="exp-item exp-item--lg">
+        <img src="assets/img/exp-01.jpg" alt="" loading="lazy">
+        <figcaption><span>Inner Circle Programs</span>High-touch mentorship and transformation.</figcaption>
+      </figure>
+      <figure class="exp-item">
+        <img src="assets/img/exp-02.jpg" alt="" loading="lazy">
+        <figcaption><span>Flagship Events</span>Immersive experiences that shift everything.</figcaption>
+      </figure>
+      <figure class="exp-item">
+        <img src="assets/img/exp-03.jpg" alt="" loading="lazy">
+        <figcaption><span>Private Sanctuary</span>Your personal HQ inside the city.</figcaption>
+      </figure>
+      <figure class="exp-item">
+        <img src="assets/img/exp-04.jpg" alt="" loading="lazy">
+        <figcaption><span>Embodicode Retreats</span>Deep restoration, identity realignment.</figcaption>
+      </figure>
+      <figure class="exp-item">
+        <img src="assets/img/exp-05.jpg" alt="" loading="lazy">
+        <figcaption><span>Implementation Labs</span>Done-for-you execution with measurable ROI.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ============ FINAL CTA — minimal underline email field, no filled button.
-     Pattern from BYQ "strobe-footer-1" (Newsletter Signup Footer), reduced to a single
-     underline input to keep the "no UI chrome" rule from the brief. ============ -->
+<!-- ============ FEATURE STRIP ============ -->
+<section class="feature-strip">
+  <div class="feature-item">
+    <span class="feature-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.2"/><path d="M1.5 8H14.5M8 1.5C9.8 3.4 10.8 5.6 10.8 8C10.8 10.4 9.8 12.6 8 14.5C6.2 12.6 5.2 10.4 5.2 8C5.2 5.6 6.2 3.4 8 1.5Z" stroke="currentColor" stroke-width="1.2"/></svg></span>
+    <div><strong>Global Access</strong><p>Work from anywhere in the city.</p></div>
+  </div>
+  <div class="feature-item">
+    <span class="feature-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1L9.8 6.2L15 8L9.8 9.8L8 15L6.2 9.8L1 8L6.2 6.2L8 1Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg></span>
+    <div><strong>Private &amp; Curated</strong><p>By application or invitation.</p></div>
+  </div>
+  <div class="feature-item">
+    <span class="feature-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1.5 12.5L6 7L9 10L14.5 3.5M14.5 3.5H10.5M14.5 3.5V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <div><strong>Proven Frameworks</strong><p>Built from real world transformations.</p></div>
+  </div>
+  <div class="feature-item">
+    <span class="feature-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.5L14 3.8V7.5C14 11 11.5 13.6 8 14.5C4.5 13.6 2 11 2 7.5V3.8L8 1.5Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg></span>
+    <div><strong>Legacy by Design</strong><p>Build impact that outlives you.</p></div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials">
+  <div class="testimonials-head">
+    <p class="eyebrow eyebrow--rule">Client Transformations</p>
+    <h2>Different World. <em>Different Results.</em></h2>
+    <a class="text-link" href="#access">View More Stories <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4.5M11 3V9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+
+  <div class="testimonial-row">
+    <button class="t-arrow t-arrow--prev" type="button" aria-label="Previous">‹</button>
+    <div class="t-track">
+      <blockquote class="t-card">
+        <span class="quote-mark">“</span>
+        <p>Bold Miracles gave me the clarity, the positioning, and the system to become the go-to in my industry. Income tripled. Impact 10x.</p>
+        <footer>
+          <img src="assets/img/avatar-richard.jpg" alt="" loading="lazy">
+          <div><cite>Richard T.</cite><span>Founder, Real Estate</span></div>
+        </footer>
+      </blockquote>
+      <blockquote class="t-card">
+        <span class="quote-mark">“</span>
+        <p>I didn't find Bold Miracles. It found me when I was ready to become who I was meant to be.</p>
+        <footer>
+          <img src="assets/img/avatar-isabella.jpg" alt="" loading="lazy">
+          <div><cite>Isabella M.</cite><span>CEO, Wellness Brand</span></div>
+        </footer>
+      </blockquote>
+      <blockquote class="t-card">
+        <span class="quote-mark">“</span>
+        <p>The frameworks, the people, the energy — this is a different level. This is Miracle City.</p>
+        <footer>
+          <img src="assets/img/avatar-michael.jpg" alt="" loading="lazy">
+          <div><cite>Michael L.</cite><span>Investor &amp; Speaker</span></div>
+        </footer>
+      </blockquote>
+    </div>
+    <button class="t-arrow t-arrow--next" type="button" aria-label="Next">›</button>
+  </div>
+</section>
+
+<!-- ============ FOUNDER ============ -->
+<section class="founder" id="founder">
+  <figure class="founder-photo">
+    <img src="assets/img/founder.jpg" alt="Portrait of Mia Angeles, founder and chief architect of Bold Miracles">
+  </figure>
+
+  <div class="founder-copy">
+    <p class="eyebrow">Founded by Purpose</p>
+    <h2>Built on Identity.<br><em>Driven by Impact.</em></h2>
+    <p>Bold Miracles was created for those who refuse to play small.<br>We don't follow trends. We set standards.<br>We build identities. We design legacies.</p>
+    <p class="signature">Mia Angeles</p>
+    <p class="founder-name">Mia Angeles</p>
+    <p class="founder-role">Founder &amp; Chief Architect</p>
+  </div>
+
+  <ul class="founder-values">
+    <li><span class="value-icon">◆</span><div><strong>Identity First</strong><p>We build from who you are, not just what you do.</p></div></li>
+    <li><span class="value-icon">◆</span><div><strong>Standards Over Trends</strong><p>We create timeless frameworks that compound.</p></div></li>
+    <li><span class="value-icon">◆</span><div><strong>Influence With Integrity</strong><p>We lead with impact, not ego.</p></div></li>
+    <li><span class="value-icon">◆</span><div><strong>Legacy by Design</strong><p>We build what lives beyond our lifetime.</p></div></li>
+  </ul>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
 <section class="final-cta" id="access">
-  <p class="eyebrow eyebrow--center">(Access)</p>
-  <h2>The atelier is<br>by invitation.</h2>
-  <p class="final-cta-copy">Join the list. We open a small number of seats before each sitting.</p>
+  <div class="final-cta-copy">
+    <p class="eyebrow">Your Next Level Is</p>
+    <h2>WAITING INSIDE.</h2>
+    <p>Enter Miracle City and step into the ecosystem that's designed for those ready to lead.</p>
+  </div>
+
   <form class="access-form" onsubmit="return false">
     <label for="access-email" class="sr-only">Email address</label>
-    <input id="access-email" type="email" placeholder="Email address" required>
-    <button type="submit">
-      <span>Request invitation</span>
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H5.5M12.5 3.5V10.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
+    <input id="access-email" type="email" placeholder="Enter your email" required>
+    <button type="submit" class="btn btn--primary"><span>Enter the City</span></button>
+    <p class="form-disclaimer">By entering, you agree to receive exclusive insights and invitations from Bold Miracles.</p>
   </form>
+
+  <div class="final-cta-seal">
+    <svg width="52" height="52" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+      <circle cx="17" cy="17" r="15.5" stroke="currentColor" stroke-width="1"/>
+      <path d="M17 5.5L19.6 14.4L28.5 17L19.6 19.6L17 28.5L14.4 19.6L5.5 17L14.4 14.4L17 5.5Z" stroke="currentColor" stroke-width="1"/>
+    </svg>
+    <p class="seal-word">Bold Miracles</p>
+    <p class="seal-sub">Miracle City<br>Your legacy begins here.</p>
+  </div>
 </section>
 
-<footer class="site-footer" id="contact">
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <span class="wordmark">Maison Noir</span>
-      <p class="footer-tag">Paris — since 2019</p>
-    </div>
-    <div class="footer-col">
-      <p class="footer-col-label">Atelier</p>
-      <a href="#ateliers">Ateliers</a>
-      <a href="#edit">The Edit</a>
-      <a href="#">Archive</a>
-    </div>
-    <div class="footer-col">
-      <p class="footer-col-label">House</p>
-      <a href="#press">Press</a>
-      <a href="#access">Access</a>
-      <a href="mailto:press@maisonnoir.example">Contact</a>
-    </div>
-    <div class="footer-col">
-      <p class="footer-col-label">Follow</p>
-      <a href="#">Instagram</a>
-      <a href="#">Reserved&nbsp;list</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2026 Maison Noir. All rights reserved.</span>
-    <span>Privacy — Terms</span>
+<footer class="site-footer">
+  <span>© 2026 Bold Miracles. All rights reserved.</span>
+  <nav class="footer-links">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms &amp; Conditions</a>
+    <a href="#">Contact</a>
+  </nav>
+  <div class="footer-social">
+    <a href="#" aria-label="Instagram">IG</a>
+    <a href="#" aria-label="LinkedIn">in</a>
+    <a href="#" aria-label="YouTube">YT</a>
   </div>
 </footer>
 
